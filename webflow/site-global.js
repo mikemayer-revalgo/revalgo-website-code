@@ -51,9 +51,10 @@ se:'<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="m9 12 2 2 4-4
 var G=[
 {t:'Automation products',o:1,l:[['so','Sales order automation','/products/sales-order-automation','Orders from any channel into your ERP'],['pu','Purchasing automation','/products/purchasing-automation','Supplier confirmations and POs'],['ap','AP automation','/products/ap-automation','Three-way match and early-pay discounts'],['bid','Bid automation','/products/bid-automation','Quote bids from portals and email'],['ct','Content automation','/products/content-automation','Product content, ready to publish'],['vo','AI voice agent','/ai-voice-agent','Takes inbound phone orders']]},
 {t:'Solutions',l:[['sa','For sales teams','/solutions/sales-teams'],['pt','For purchasing teams','/solutions/purchasing-teams'],['ind','Electrical distributors','/electrical-distributors'],['ind','PVF and plumbing','/pvf-plumbing-distributors'],['ind','HVACR distributors','/hvacr-distributors'],['ind','Industrial MRO','/industrial-mro-distributors'],['ind','Building materials','/building-materials-distributors'],['ind','Beverage and food','/beverage-food-distributors']]},
-{t:'Company',l:[['why','Why Revalgo','/why-revalgo'],['ab','About us','/about-us'],['cu','Customers and results','/customers-and-results'],['ca','Careers','/careers'],['bl','Blog','/blogs'],['fq','FAQ','/faq'],['co','Contact us','/contact-us']]}
+{t:'Resources',l:[['ap','Product sheets','/resources'],['cu','Customer stories','/customers-and-results'],['bl','Blog','/blogs'],['ev','Events','/events']]},
+{t:'Company',l:[['why','Why Revalgo','/why-revalgo'],['ab','About us','/about-us'],['ca','Careers','/careers'],['fq','FAQ','/faq'],['co','Contact us','/contact-us']]}
 ];
-var Q=[['ho','Home','/'],['ig','Integrations','/integrations'],['se','Security','/security'],['ev','Events','/events']];
+var Q=[['ho','Home','/'],['ig','Integrations','/integrations'],['se','Security','/security']];
 function ic(k){return '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+I[k]+'</svg>';}
 var css='.rvm2-scrim{position:fixed;left:0;right:0;bottom:0;background:rgba(20,19,15,.38);opacity:0;pointer-events:none;transition:opacity .25s;z-index:9998}'+
 '.rvm2-scrim.on{opacity:1;pointer-events:auto}'+
