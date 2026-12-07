@@ -153,7 +153,7 @@
     '@keyframes rvxscan{0%,100%{transform:translateY(0)}50%{transform:translateY(32px)}}' +
     '@keyframes rvxlight{0%,60%,100%{opacity:.3}20%,40%{opacity:1}}' +
     '@media (prefers-reduced-motion:reduce){.rvx-on *{animation:none!important}}' +
-    '@media (max-width:640px){.rvwx li{padding-left:38px!important}.rvx-fig{padding:10px}.rvx-fig figcaption{font-size:14px}}';
+    '@media (max-width:640px){.rvx-fig svg text{display:none}.rvwx li{padding-left:38px!important}.rvx-fig{padding:10px}.rvx-fig figcaption{font-size:14px}}';
   var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
 
   var cards = document.querySelectorAll('.rvw-grid .rvw-card');
