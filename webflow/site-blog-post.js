@@ -6,6 +6,7 @@
     'non-stock': "A single non-stock line can easily take 30 to 45 minutes of a rep's time.",
     'order-entry-doc': 'Document conversion is useful, but it is less than 15% of what your sales team actually does to get an order out the door.',
     'why-order-automation': 'Most order automation projects at distributors fail because the tool only works when customers send orders in a fixed format.',
+    'rexel-usa': 'Customers send orders in every format imaginable: email threads, PDFs, spreadsheets, images and even handwritten notes.',
     '5-signs': 'Most distribution sales teams did not sign up to be data entry clerks.'
   };
   var css = '.rvp-lead{margin:0 0 28px;padding:18px 22px 18px 24px;border-left:5px solid #e08a2e;background:#fff6e8;border-radius:0 12px 12px 0}' +
