@@ -130,9 +130,9 @@
   var MAP = [[/built by/i, 'leaders'], [/builds the order/i, 'order'], [/goes looking/i, 'bid'], [/root cause/i, 'purchasing'], [/clear themselves/i, 'ap'], [/clean product data/i, 'content'], [/one platform/i, 'suite']];
 
   var css = '' +
-    '.rvwx li{list-style:none!important;position:relative;padding-left:42px!important;margin-bottom:14px}' +
+    '.rvwx ul{padding-top:6px!important}.rvwx li{list-style:none!important;position:relative;padding-left:42px!important;margin-bottom:14px}' +
     '.rvwx li::before,.rvwx li::marker{display:none!important;content:none!important}' +
-    '.rvwx .rvx-ic{position:absolute;left:0;top:-1px;width:30px;height:30px;border-radius:50%;background:' + CREAM + ';border:1.5px solid ' + AMBER + ';color:' + NAVY + ';display:flex;align-items:center;justify-content:center}' +
+    '.rvwx .rvx-ic{position:absolute;left:0;top:3px;width:30px;height:30px;border-radius:50%;background:' + CREAM + ';border:1.5px solid ' + AMBER + ';color:' + NAVY + ';display:flex;align-items:center;justify-content:center}' +
     '.rvwx .rvx-ic svg{width:18px;height:18px}' +
     '.rvwx li strong{font-weight:700;color:' + NAVY + ';background:linear-gradient(transparent 62%,rgba(244,162,74,.35) 0)}' +
     '.rvx-fig{margin:6px 0 22px;padding:14px 16px 12px;background:' + CREAM + ';border:1px solid ' + BLUE + ';border-radius:14px;max-width:760px}' +
