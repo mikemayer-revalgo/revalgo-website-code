@@ -103,14 +103,10 @@
     var wrap = document.createElement('div');
     wrap.className = 'rvq-wrap';
 
-    var inp = document.getElementById('rvm-gq');
-    if (!inp) {
-      var tool = document.createElement('div');
-      tool.className = 'rvq-tool';
-      tool.innerHTML = '<label for="rvq-find">Find a term</label><input id="rvq-find" type="search" placeholder="Try ERP, invoice or SOC 2" autocomplete="off">';
-      wrap.appendChild(tool);
-      inp = tool.querySelector('input');
-    }
+    var tool = document.createElement('div');
+    tool.className = 'rvq-tool';
+    tool.innerHTML = '<label for="rvq-find">Find a term</label><input id="rvq-find" type="search" placeholder="Try ERP, invoice or SOC 2" autocomplete="off"><p class="rvq-count" id="rvq-count" aria-live="polite"></p>';
+    wrap.appendChild(tool);
 
     var cards = [];
     var sections = [];
@@ -188,22 +184,31 @@
     host.insertBefore(wrap, dl);
     dl.style.display = 'none';
     dl.setAttribute('aria-hidden', 'true');
+    var inp = tool.querySelector('input');
+    var cnt = tool.querySelector('#rvq-count');
     function run() {
       var q = inp.value.trim().toLowerCase();
       var shown = 0;
       sections.forEach(function (s) { s.__n = 0; });
       cards.forEach(function (c) {
-        var x = c.el.querySelectorAll('dt,dd');
-        for (var j = 0; j < x.length; j++) x[j].style.display = '';
         var ok = !q || c.text.indexOf(q) > -1;
         c.el.style.display = ok ? '' : 'none';
         if (ok) { shown++; c.sec.__n++; }
       });
       sections.forEach(function (s) { s.style.display = s.__n ? '' : 'none'; });
       none.style.display = shown ? 'none' : 'block';
+      cnt.textContent = q ? (shown + (shown === 1 ? ' term matches' : ' terms match')) : cards.length + ' terms in three chapters';
     }
     inp.addEventListener('input', run);
     run();
+    function dedupe() {
+      var g = document.querySelectorAll('.rvm-gs');
+      for (var q = 1; q < g.length; q++) g[q].parentNode.removeChild(g[q]);
+    }
+    dedupe();
+    var mo = new MutationObserver(dedupe);
+    mo.observe(host, { childList: true, subtree: true });
+    setTimeout(function () { mo.disconnect(); }, 8000);
 
     if ('IntersectionObserver' in window) {
       var io = new IntersectionObserver(function (es) {
